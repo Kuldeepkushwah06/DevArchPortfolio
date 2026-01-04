@@ -17,6 +17,7 @@ const Header = () => {
     const navLinks = [
         { name: 'About', href: '#about' },
         { name: 'Services', href: '#services' },
+        { name: 'Process', href: '#process' },
         { name: 'Work', href: '#projects' },
         { name: 'Contact', href: '#contact' },
     ];
